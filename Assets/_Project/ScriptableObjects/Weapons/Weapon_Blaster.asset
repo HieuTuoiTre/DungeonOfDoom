@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 631c6a72efb8c1147915db180d0265a3, type: 3}
+  m_Name: Weapon_Blaster
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonOfDoom.WeaponData
+  weaponName: Arc Slash
+  weaponId: blaster
+  accentColor: {r: 1, g: 0.88, b: 0.35, a: 1}
+  damage: 1
+  fireRate: 5
+  projectileSpeed: 18
+  projectileLifetime: 1.5
+  pelletsPerShot: 1
+  spreadAngle: 0
+  damageType: 0
+  recoilForce: 0
+  projectilePrefab: {fileID: 7816012999531273866, guid: e3dff52839bc6a346956ec9d604ad65a, type: 3}

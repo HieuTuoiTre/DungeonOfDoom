@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a8c3a2767879ae40afabb681ce89179, type: 3}
+  m_Name: Biome_Forest
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonOfDoom.BiomeTheme
+  biomeId: 0
+  displayName: American Forest
+  skyColor: {r: 0.105882354, g: 0.20784314, b: 0.21960784, a: 1}
+  ambientLightColor: {r: 0.9098039, g: 0.9607843, b: 0.9254902, a: 1}
+  ambientLightIntensity: 0.95
+  groundTopTile: {fileID: 11400000, guid: 1c6431bb93ad7c7408a7267f88e5efd8, type: 2}
+  groundFillTile: {fileID: 11400000, guid: e00a856d3e5f46c4ba1b5b8370a57881, type: 2}
+  backgroundTile: {fileID: 0}
+  fillBackgroundTiles: 0
+  decorativeProps:
+  - {fileID: 2018053615, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 1746087828, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 1729978713, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 1652771774, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 1637868511, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 1074053915, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: 539778625, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  - {fileID: -116768579, guid: 5fe5454ec8605de43809133b020d1b69, type: 3}
+  enemyPrefabs:
+  - {fileID: 5820697609699242545, guid: 9c63027cac5d5d74b84b7bd1391b5e3b, type: 3}
+  - {fileID: 6698147471991221988, guid: 62331c41db8e6b34ab7cf66f56dc40a3, type: 3}
+  - {fileID: 6949707084121751686, guid: f77bc8bb64843fe4ea4e62a4189ed0c8, type: 3}
+  - {fileID: 8968749402970562542, guid: 1a84a74f496e3d34f8119d72f503a8fb, type: 3}

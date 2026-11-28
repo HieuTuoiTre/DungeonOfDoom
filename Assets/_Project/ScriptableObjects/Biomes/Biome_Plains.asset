@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a8c3a2767879ae40afabb681ce89179, type: 3}
+  m_Name: Biome_Plains
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonOfDoom.BiomeTheme
+  biomeId: 1
+  displayName: Emerald Plains
+  skyColor: {r: 0.16862746, g: 0.35686275, b: 0.42352942, a: 1}
+  ambientLightColor: {r: 1, g: 0.972549, b: 0.9098039, a: 1}
+  ambientLightIntensity: 1
+  groundTopTile: {fileID: 11400000, guid: 65f5180f1d39f2d4a91ec2bc881498cc, type: 2}
+  groundFillTile: {fileID: 11400000, guid: 2399edc556fa33b4db21dea7ecc04369, type: 2}
+  backgroundTile: {fileID: 0}
+  fillBackgroundTiles: 0
+  decorativeProps:
+  - {fileID: 2113060731, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  - {fileID: 2062428198, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  - {fileID: 1489598022, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  - {fileID: 921424544, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  - {fileID: 412882671, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  - {fileID: 98221129, guid: 29e21165cb3ae334d969d4be634eaa9e, type: 3}
+  enemyPrefabs:
+  - {fileID: 5820697609699242545, guid: 9c63027cac5d5d74b84b7bd1391b5e3b, type: 3}
+  - {fileID: 8968749402970562542, guid: 1a84a74f496e3d34f8119d72f503a8fb, type: 3}
+  - {fileID: 6698147471991221988, guid: 62331c41db8e6b34ab7cf66f56dc40a3, type: 3}
+  - {fileID: 6949707084121751686, guid: f77bc8bb64843fe4ea4e62a4189ed0c8, type: 3}

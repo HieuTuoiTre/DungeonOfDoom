@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35d410e109182564cac807added60b29, type: 3}
+  m_Name: SoundLibrary_Default
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonOfDoom.SoundLibrary
+  menuMusic: {fileID: 8300000, guid: 0f0eae34ae9d122488a61602ce38dc5f, type: 3}
+  forestPlainsMusic: {fileID: 8300000, guid: 7812c0ff41dd0ae40a10fd6f14807e74, type: 3}
+  winterMusic: {fileID: 8300000, guid: ecd482b2e813352418275428ed1a64f9, type: 3}
+  bossMusic: {fileID: 8300000, guid: 709d5d7d95eecf647b97e9f077eff038, type: 3}
+  forestAmbient: {fileID: 8300000, guid: b2efe8897b509564fba96a6325e6aa4b, type: 3}
+  winterAmbient: {fileID: 8300000, guid: 8fe948e13ba01814c82326c107144fb2, type: 3}
+  dungeonAmbient: {fileID: 8300000, guid: 667faf6fa2e139048a2da11f4c5a6d02, type: 3}
+  jumpClip: {fileID: 8300000, guid: 0ec04a5beca9cdd498aca169614e7c0f, type: 3}
+  dashClip: {fileID: 8300000, guid: 7000a09c78677b842b82ed7cad0af80c, type: 3}
+  shootClip: {fileID: 8300000, guid: 00e07ee1d08288047aae30115eb62bec, type: 3}
+  weaponSwitchClip: {fileID: 8300000, guid: a6ac1860e99dc3d42baa4566893cdec2, type: 3}
+  gravityFlipClip: {fileID: 8300000, guid: 859fa4761a1c4084f8533642b323b589, type: 3}
+  hurtClip: {fileID: 8300000, guid: c62bbd5a61b3bdc42bf77dcf1b914dc1, type: 3}
+  pickupClip: {fileID: 8300000, guid: 726cf93f34bcff84fbef08c56efbc880, type: 3}
+  buttonClickClip: {fileID: 8300000, guid: 10d82483449c7a24da6d693f3dbf15c2, type: 3}
+  victoryClip: {fileID: 8300000, guid: 3a869838bf90c4f41beeebe618d73398, type: 3}
+  gameOverClip: {fileID: 8300000, guid: 365d2ee8824704243b3e4d89f3cc3441, type: 3}
+  enemyHitClip: {fileID: 8300000, guid: ccb6cb82ec50f77458c27c997d9f559d, type: 3}
+  enemyDefeatedClip: {fileID: 8300000, guid: 0ea6df40dc29ac74281be9d4832d39c6, type: 3}
+  bossAttackClip: {fileID: 8300000, guid: 353efb9e54eff3048bc8f4850e414519, type: 3}
+  bossTransformClip: {fileID: 8300000, guid: aacb8fc781b37e64a9675de6030eca27, type: 3}
+  abyssalSpellSlamClip: {fileID: 8300000, guid: 608f2e4baf98f984b9b2e09af4123355, type: 3}

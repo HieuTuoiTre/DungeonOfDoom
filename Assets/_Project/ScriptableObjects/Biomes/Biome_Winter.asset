@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a8c3a2767879ae40afabb681ce89179, type: 3}
+  m_Name: Biome_Winter
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonOfDoom.BiomeTheme
+  biomeId: 2
+  displayName: Frozen Tundra
+  skyColor: {r: 0.08627451, g: 0.15294118, b: 0.25882354, a: 1}
+  ambientLightColor: {r: 0.8627451, g: 0.93333334, b: 1, a: 1}
+  ambientLightIntensity: 0.95
+  groundTopTile: {fileID: 11400000, guid: 190047549f2da7a4290c589348553639, type: 2}
+  groundFillTile: {fileID: 11400000, guid: 56a91b70797ade843a3b6440eca2d95f, type: 2}
+  backgroundTile: {fileID: 0}
+  fillBackgroundTiles: 0
+  decorativeProps: []
+  enemyPrefabs:
+  - {fileID: 909446337984318421, guid: cd30324c1f1d0ca439b3481d37d7b5e0, type: 3}
+  - {fileID: 6698147471991221988, guid: 62331c41db8e6b34ab7cf66f56dc40a3, type: 3}
+  - {fileID: 6949707084121751686, guid: f77bc8bb64843fe4ea4e62a4189ed0c8, type: 3}
+  - {fileID: 8968749402970562542, guid: 1a84a74f496e3d34f8119d72f503a8fb, type: 3}
